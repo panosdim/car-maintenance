@@ -8,30 +8,22 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import com.panosdim.carmaintenance.model.Car
-import com.panosdim.carmaintenance.paddingLarge
-import com.panosdim.carmaintenance.paddingSmall
 
 @Composable
 fun CarDetails(car: Car) {
-    val verticalScrollState = rememberScrollState()
-
     Column(
-        Modifier
-            .padding(paddingLarge)
+        modifier = Modifier
             .fillMaxWidth()
+            .verticalScroll(rememberScrollState())
+            .padding(horizontal = 16.dp, vertical = 8.dp),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        Column(
-            modifier = Modifier
-                .verticalScroll(verticalScrollState)
-                .fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(paddingSmall)
-        ) {
-            ServiceDetails(car = car)
-            TiresDetails(car = car)
-            KTEODetails(car = car)
-            InjectorDetails(car = car)
-            TimingBeltDetails(car)
-        }
+        ServiceDetails(car = car)
+        TiresDetails(car = car)
+        KTEODetails(car = car)
+        InjectorDetails(car = car)
+        TimingBeltDetails(car = car)
     }
 }

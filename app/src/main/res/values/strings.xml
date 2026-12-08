@@ -68,4 +68,10 @@
     <string name="previous">Previous</string>
     <string name="next">Next</string>
     <string name="swap_tires_performed">Swap Performed At</string>
+    <string name="status_ok">OK</string>
+    <string name="status_due_soon">Due soon</string>
+    <string name="status_overdue">Overdue</string>
+    <string name="last_done">Last</string>
+    <string name="next_due">Next</string>
+    <string name="not_recorded">Not recorded</string>
 </resources>
