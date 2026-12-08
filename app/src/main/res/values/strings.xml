@@ -65,8 +65,6 @@
     <string name="next_car_tires_swap">Next Tires Swap</string>
     <string name="car_update_title">Update Car</string>
     <string name="update_car_message">Car updated successfully</string>
-    <string name="previous">Previous</string>
-    <string name="next">Next</string>
     <string name="swap_tires_performed">Swap Performed At</string>
     <string name="status_ok">OK</string>
     <string name="status_due_soon">Due soon</string>

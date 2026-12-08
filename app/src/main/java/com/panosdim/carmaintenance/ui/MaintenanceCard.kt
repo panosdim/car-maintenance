@@ -156,7 +156,7 @@ fun MaintenanceCard(
 @Composable
 private fun StatusBadge(status: MaintenanceStatus) {
     val color = status.color()
-    val (icon, label) = when (status) {
+    val [icon, label] = when (status) {
         MaintenanceStatus.OK -> Icons.Filled.CheckCircle to stringResource(R.string.status_ok)
         MaintenanceStatus.DUE_SOON -> Icons.Filled.Warning to stringResource(R.string.status_due_soon)
         MaintenanceStatus.OVERDUE -> Icons.Filled.Error to stringResource(R.string.status_overdue)

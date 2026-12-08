@@ -82,7 +82,7 @@ fun MainScreen() {
     var cars by remember { mutableStateOf(emptyList<Car>()) }
     var isLoading by remember { mutableStateOf(false) }
 
-    // Id of the car currently shown. Survives configuration changes.
+    // ID of the car currently shown. Survives configuration changes.
     var selectedCarId by rememberSaveable { mutableStateOf<String?>(null) }
     // Ids known before the last update, used to jump to a newly added car.
     var knownCarIds by remember { mutableStateOf<Set<String>?>(null) }
